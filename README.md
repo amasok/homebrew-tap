@@ -1,2 +1,2 @@
 # homebrew-tap
-Homebrew tap for asagao
+Homebrew tap for asagao and yugao
